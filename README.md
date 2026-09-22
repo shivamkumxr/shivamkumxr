@@ -16,21 +16,16 @@
 
 <!-- ─── SOCIAL BADGES ─── -->
 <p>
-  <a href="https://github.com/shivamkumxr">
-    <img src="https://komarev.com/ghpvc/?username=shivamkumxr&style=for-the-badge&color=0e4429&label=PROFILE+VIEWS" alt="Profile Views" />
-  </a>
-  &nbsp;
-  <a href="YOUR_LINKEDIN_URL">
+  
+
+  <a href="https://www.linkedin.com/in/shivam-kumar-3a113b288/">
     <img src="https://img.shields.io/badge/-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:shivamkumarcsit@gmail.com">
     <img src="https://img.shields.io/badge/-EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  &nbsp;
-  <a href="https://github.com/shivamkumxr">
-    <img src="https://img.shields.io/badge/-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  
 </p>
 
 </div>
@@ -81,12 +76,12 @@ that solve real problems at scale.
 
 | | |
 |:---|:---|
-| 💻 **Languages** | Python, SQL, C++, TypeScript |
-| 🧠 **AI/ML** | PyTorch, TensorFlow, Scikit-learn |
+| 💻 **Languages** | Python, SQL, |
+| 🧠 **AI/ML** | PyTorch,Scikit-learn |
 | 🤖 **GenAI** | LLMs, RAG, LangChain, AI Agents |
-| 🔌 **Backend** | FastAPI, Node.js, REST APIs |
+| 🔌 **Backend** | FastAPI,REST APIs |
 | ☁️ **Cloud** | AWS, Docker, CI/CD |
-| 🗄️ **Data** | PostgreSQL, MongoDB, Redis |
+| 🗄️ **Data** | PostgreSQL,Redis |
 
 <br/>
 
@@ -109,15 +104,11 @@ that solve real problems at scale.
 <!-- PROGRAMMING -->
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 
 <br/><br/>
 
 <!-- ML & DL -->
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
@@ -139,12 +130,10 @@ that solve real problems at scale.
 
 <!-- BACKEND, CLOUD, DATABASES -->
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-web-services&logoColor=FF9900" alt="AWS" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/CI%2FCD-0f172a?style=for-the-badge&logoColor=white" alt="CI/CD" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 
@@ -325,11 +314,7 @@ that solve real problems at scale.
   </a>
 </p>
 
-<p>
-  <a href="https://github.com/shivamkumxr">
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shivamkumxr&hide_border=true&bg_color=0d1117&color=38bdf8&line=1f6feb&point=38bdf8&area=true&area_color=1e3a5f" alt="Contribution Graph" />
-  </a>
-</p>
+
 
 <p>
   <a href="https://github.com/shivamkumxr">
