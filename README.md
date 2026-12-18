@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,35:0f172a,70:1f6feb,100:38bdf8&height=230&section=header&text=SHIVAM%20KUMAR&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=CS%20Student%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Open%20Source%20Contributor&descSize=17&descAlignY=58&descColor=bae6fd&animation=fadeIn" alt="Shivam Kumar" />
 
 <a href="https://github.com/shivamkumxr">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=35&lines=B.Tech+CS+%C2%B7+M.J.P.+Rohilkhand+University;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Supabase;Generative+AI+%C2%B7+Data+Visualization+%C2%B7+Docker+%C2%B7+AWS;Open-source+contributor+%40+aeon;Looking+for+an+AI%2FML+internship" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=35&lines=B.Tech+CS+%C2%B7+M.J.P.+Rohilkhand+University;4+merged+PRs+in+aeon-toolkit;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Supabase;Generative+AI+%C2%B7+Data+Visualization+%C2%B7+Docker+%C2%B7+AWS;Looking+for+an+AI%2FML+internship" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -20,11 +20,39 @@
 
 I'm a **B.Tech Computer Science student** at M.J.P. Rohilkhand University, Bareilly. I build **Generative AI products on top of LLM APIs**, contribute to **open source**, and I'm going deeper into AI/ML fundamentals.
 
-- 🔨 Built **Stitcher**, an AI fashion-styling platform with a real backend and **REST APIs**
-- 🧩 Open-source contributor to **aeon**, a time-series ML toolkit
+- 🧩 **4 merged PRs** in **aeon**, a time-series ML toolkit, including `PELTSegmenter` and `Shapeleter`
+- 🔨 Built **StitchFits**, an AI stylist with virtual try-on, deployed on Vercel
 - 📊 Data analysis and visualization with **Pandas, Matplotlib, Seaborn, Plotly**
 - 🧠 Daily **DSA practice in C++**
 - 🎯 **Open to AI/ML internships**
+
+<br/>
+
+## 🧩 Open Source: aeon
+
+Contributions to [**aeon**](https://github.com/aeon-toolkit/aeon), a scikit-learn-compatible toolkit for time-series machine learning. **All four PRs merged.**
+
+| PR | What | Status |
+|:--|:--|:--|
+| [#3969](https://github.com/aeon-toolkit/aeon/pull/3969) | `PELTSegmenter`: native PELT change-point segmentation (I maintain it) | ✅ Merged |
+| [#3890](https://github.com/aeon-toolkit/aeon/pull/3890) | `ShapeleterTransform` + `ShapeleterClassifier` | ✅ Merged |
+| [#3916](https://github.com/aeon-toolkit/aeon/pull/3916) | 1d-SAX | ✅ Merged |
+| [#3906](https://github.com/aeon-toolkit/aeon/pull/3906) | `ElasticEnsemble` fix for unequal-length series | ✅ Merged |
+
+<br/>
+
+## 🚀 Project
+
+### 🔹 [StitchFits](https://github.com/shivamkumxr/STITCHFITS) · [Live demo](https://stitchfits.vercel.app)
+
+**Upload one photo, see the outfit on yourself, then buy it from Myntra or Ajio.** AI stylist and virtual try-on for Indian D2C fashion.
+
+`Next.js` `TypeScript` `LangGraph` `Groq` `Supabase` `Redis` `Cloudinary` `Vercel`
+
+- AI stylist that **never recommends a product outside the catalogue**: every returned ID is validated against the database
+- Virtual try-on studio with a before/after slider
+- Production rate limiting that **fails closed**, plus 83 tests
+- Evolved from the team project **FitCheck**
 
 <br/>
 
@@ -79,32 +107,6 @@ I'm a **B.Tech Computer Science student** at M.J.P. Rohilkhand University, Barei
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
 
 </div>
-
-<br/>
-
-## 🚀 Project
-
-### 🔹 Stitcher
-
-AI-powered **fashion styling and affiliate platform**, built end to end.
-
-`Generative AI` `Groq` `Supabase` `Cloudinary` `Vercel` `REST APIs`
-
-- AI-driven styling suggestions powered by LLM APIs
-- Affiliate-based product flow
-- Evolved from the team project **FitCheck**
-
-<br/>
-
-## 🧩 Open Source Contributor: aeon
-
-Contributions to [**aeon**](https://github.com/aeon-toolkit/aeon), a scikit-learn-compatible toolkit for time-series machine learning.
-
-| PR | What |
-|:--|:--|
-| [#3969](https://github.com/aeon-toolkit/aeon/pull/3969) | `PELTSegmenter`, change-point segmentation |
-| [#3890](https://github.com/aeon-toolkit/aeon/pull/3890) | `Shapeleter` |
-| [#3916](https://github.com/aeon-toolkit/aeon/pull/3916) · [#3906](https://github.com/aeon-toolkit/aeon/pull/3906) | Additional contributions |
 
 <br/>
 
