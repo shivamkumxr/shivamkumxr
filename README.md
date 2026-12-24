@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,35:0f172a,70:1f6feb,100:38bdf8&height=230&section=header&text=SHIVAM%20KUMAR&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=CS%20Student%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Open%20Source%20Contributor&descSize=17&descAlignY=58&descColor=bae6fd&animation=fadeIn" alt="Shivam Kumar" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=35&lines=B.Tech+CS+%C2%B7+M.J.P.+Rohilkhand+University;4+merged+PRs+in+aeon-toolkit;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Supabase;Generative+AI+%C2%B7+Data+Visualization+%C2%B7+Docker+%C2%B7+AWS;Looking+for+an+AI%2FML+internship" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=35&lines=B.Tech+CS+%C2%B7+M.J.P.+Rohilkhand+University;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Supabase;Looking+for+an+AI%2FML+internship" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -15,23 +15,30 @@
 ## 👋 About
 
 I'm a **B.Tech Computer Science student** at M.J.P. Rohilkhand University, Bareilly.<br/>
-I build **Generative AI products on top of LLM APIs**, contribute to **open source**,<br/>
-and I'm going deeper into AI/ML fundamentals.
+I build **Generative AI products** and contribute to **time-series ML libraries**.
 
 🧠 Daily **DSA practice in C++** &nbsp;•&nbsp; 🎯 **Open to AI/ML internships**
 
 <br/>
 
-## 🧩 Open Source: aeon
+## 🧩 Open Source
 
-Contributions to [**aeon**](https://github.com/aeon-toolkit/aeon), a scikit-learn-compatible toolkit for time-series machine learning.
+**Contributor to aeon and sktime · 8 merged pull requests**
 
-| PR | What | Status |
-|:--:|:--|:--:|
-| [#3969](https://github.com/aeon-toolkit/aeon/pull/3969) | `PELTSegmenter`: native PELT change-point segmentation (I maintain it) | ✅ Merged |
-| [#3890](https://github.com/aeon-toolkit/aeon/pull/3890) | `ShapeleterTransform` + `ShapeleterClassifier` | ✅ Merged |
-| [#3916](https://github.com/aeon-toolkit/aeon/pull/3916) | 1d-SAX | ✅ Merged |
-| [#3906](https://github.com/aeon-toolkit/aeon/pull/3906) | `ElasticEnsemble` fix for unequal-length series | ✅ Merged |
+New estimators, bug fixes, tests and docs, taken through code review to merge.
+
+**[PELTSegmenter](https://github.com/aeon-toolkit/aeon/pull/3969)** · aeon<br/>
+Proposed, implemented and tested change-point detection. Listed as its maintainer.
+
+**[Shapeleter](https://github.com/aeon-toolkit/aeon/pull/3890)** · aeon<br/>
+Added a transformer and classifier, refined through an extended code review.
+
+**[FalconTSTForecaster](https://github.com/sktime/sktime/pull/11337)** · sktime<br/>
+Added a golden-output regression test and fixed a router dtype bug.
+
+**Also merged:** [1d-SAX](https://github.com/aeon-toolkit/aeon/pull/3916) · [ElasticEnsemble fix](https://github.com/aeon-toolkit/aeon/pull/3906) · [data export fix](https://github.com/aeon-toolkit/aeon/pull/3895) · forecasting docs ([1](https://github.com/sktime/sktime/pull/11267), [2](https://github.com/sktime/sktime/pull/11265))
+
+[All aeon PRs](https://github.com/aeon-toolkit/aeon/pulls?q=is%3Apr+author%3Ashivamkumxr) · [All sktime PRs](https://github.com/sktime/sktime/pulls?q=is%3Apr+author%3Ashivamkumxr)
 
 <br/>
 
@@ -53,35 +60,13 @@ AI stylist and virtual try-on for Indian D2C fashion.
 
 ## 🛠️ Tech Stack
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/C++_(DSA)-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://skillicons.dev/icons?i=python,cpp,ts,nextjs" alt="Python, C++, TypeScript, Next.js" />
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge" alt="Seaborn" />
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase,redis" alt="FastAPI, PostgreSQL, Supabase, Redis" />
 
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/REST_APIs-0f172a?style=for-the-badge" alt="REST APIs" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://skillicons.dev/icons?i=docker,aws,vercel,linux,git,github,vscode" alt="Docker, AWS, Vercel, Linux, Git, GitHub, VS Code" />
 
-<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge" alt="Generative AI" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge" alt="Groq" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-web-services&logoColor=FF9900" alt="AWS" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+`SQL` `NumPy` `Pandas` `Matplotlib` `Seaborn` `Plotly` `LangGraph` `Groq` `Cloudinary` `REST APIs` `Claude Code`
 
 <br/><br/>
 
